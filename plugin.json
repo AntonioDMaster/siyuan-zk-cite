@@ -1,0 +1,48 @@
+{
+  "name": "siyuan-zk-cite",
+  "author": "AntonioDMaster",
+  "url": "https://github.com/AntonioDMaster/siyuan-zk-cite",
+  "version": "0.4.5",
+  "minAppVersion": "3.3.1",
+  "disabledInPublish": true,
+  "backends": [
+    "windows",
+    "linux",
+    "darwin",
+    "ios",
+    "android",
+    "harmony",
+    "docker"
+  ],
+  "frontends": [
+    "desktop",
+    "mobile",
+    "browser-desktop",
+    "browser-mobile",
+    "desktop-window"
+  ],
+  "displayName": {
+    "default": "Zk-Cite",
+    "zh_CN": "Zk-Cite 引文"
+  },
+  "description": {
+    "default": "Citation plugin for SiYuan with CSL-JSON and BibLaTeX support",
+    "zh_CN": "支持 CSL-JSON 与 BibLaTeX 的思源引文插件"
+  },
+  "readme": {
+    "default": "README.md"
+  },
+  "funding": {
+    "openCollective": "",
+    "patreon": "",
+    "github": "",
+    "custom": []
+  },
+  "keywords": [
+    "citation",
+    "references",
+    "biblatex",
+    "csl-json",
+    "引文"
+  ]
+}
